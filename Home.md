@@ -8,6 +8,6 @@ We are an e-shop focused on giving the best quality on smoke-related items to ou
 - Daniel Correa Botero
 
 **Table of contents:**
-- [Commit Style Guide](https://github.com/DanielC19/buenos-humos-eshop/wiki/Comment-Style-Guide)
+- [Commit Style Guide](https://github.com/DanielC19/buenos-humos-eshop/wiki/Commit-Style-Guide)
 - [Programming Rules](https://github.com/DanielC19/buenos-humos-eshop/wiki/Programming-Rules)
 - [Programming Style Guide](https://github.com/DanielC19/buenos-humos-eshop/wiki/Programming-Style-Guide)
