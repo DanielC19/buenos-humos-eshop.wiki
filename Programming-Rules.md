@@ -21,6 +21,7 @@
 - Define fillable for mass asignment
 - Define eloquent relationships in both directions
 - Define casts for date, boolean, and JSON attributes
+- Comment all attributes of the model with @property before the class definition
 - Use soft deletes when data should be preserved
 
 # Routes
