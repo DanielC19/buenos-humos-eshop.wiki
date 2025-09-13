@@ -8,7 +8,7 @@
 - Use camelCase for method names
 - NEVER use `echo`, `print`, or `var_dump` in controllers
 - NEVER perform direct database queries using DB facade. Use Eloquent models
-- Validate all incoming requests using `validate()`, defining in the model a `$rules` variable, NEVER on the controller
+- Validate all incoming requests using `validate()`, defining in the model a `rules()` method, NEVER on the controller
 - Follow RESTful conventions when possible (index, show, create, store, edit, update, destroy)
 - Keep business logic in services and utils
 - Pass all needed variables to the view in an associative array `$viewData`
@@ -17,6 +17,7 @@
 - Model names must be singular and PascalCase
 - Table names must be plural and snake_case
 - Foreign key columns must follow pattern: {model}_id
+- Define a `rules()` static method to return the validation rules in an array
 - Define setters and getters for all attributes
 - Define fillable for mass asignment
 - Define eloquent relationships in both directions
