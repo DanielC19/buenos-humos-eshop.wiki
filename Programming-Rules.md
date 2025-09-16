@@ -1,11 +1,11 @@
 # General
 - Use type hints for all method parameters and responses
 - Use camelCase for variable names
-- Variable names should be descriptive of its contents
+- Use PascalCase for class names
+- Use camelCase for method names
+- Variable names should be descriptive of its content
 
 # Controllers
-- Use Pascal Case for class names
-- Use camelCase for method names
 - NEVER use `echo`, `print`, or `var_dump` in controllers
 - NEVER perform direct database queries using DB facade. Use Eloquent models
 - Validate all incoming requests using `validate()`, defining in the model a `rules()` method, NEVER on the controller
@@ -14,7 +14,7 @@
 - Pass all needed variables to the view in an associative array `$viewData`
 
 # Models
-- Model names must be singular and PascalCase
+- Model names must be singular
 - Table names must be plural and snake_case
 - Foreign key columns must follow pattern: {model}_id
 - Define a `rules()` static method to return the validation rules in an array
