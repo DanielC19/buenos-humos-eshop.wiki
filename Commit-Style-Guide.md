@@ -1,4 +1,4 @@
-We will use Commitizen package to standardize commit structure and manage versioning.
+We will use Commitizen package to standardize commit structure and manage versioning through Git.
 
 https://commitizen-tools.github.io/commitizen/
 
