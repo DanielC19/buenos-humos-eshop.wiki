@@ -24,6 +24,7 @@
 - Define casts for date, boolean, and JSON attributes
 - Comment all attributes of the model with @property before the class definition
 - Use soft deletes when data should be preserved
+- Methods should be ordered like: setters/getters (each attribute together), helper methods, relationships
 
 # Routes
 - **API routes:** Place in routes/api.php (if needed expose with `php artisan install:api`)
