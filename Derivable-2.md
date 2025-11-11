@@ -3,4 +3,4 @@
 
 
 # Arquitecture Diagram
-<img width="1298" height="976" alt="image" src="https://github.com/user-attachments/assets/aa34f512-1d6a-4759-811c-65fb295067de" />
+<img width="1301" height="974" alt="image" src="https://github.com/user-attachments/assets/7415a6b6-1a98-4464-b4d3-ccb9d4be9180" />
